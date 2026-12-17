@@ -1,0 +1,6 @@
+{
+  "name": "灵枢 RAG — 实时向量问答与离线知识库工作台",
+  "description": "基于 RAG 技术的 Web 智能问答工作台，支持语音输入、实时问题解析与联想关键词标签推荐、自主上传管理向量数据库与 AI 模型配置，并具备完整 PWA 离线能力。",
+  "requestFramePermissions": ["microphone", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
